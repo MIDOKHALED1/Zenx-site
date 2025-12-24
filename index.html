@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZENX — Web Solutions</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #C0392B; /* أحمر دافي */
+      --dark: #111111;
+      --gray: #666666;
+      --light: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 40px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--primary);
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 100px 80px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--gray);
+      max-width: 600px;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 80px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .section-text {
+      color: var(--gray);
+      max-width: 700px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .service-box {
+      border: 1px solid #eee;
+      padding: 30px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .service-box:hover {
+      border-color: var(--primary);
+      transform: translateY(-5px);
+    }
+
+    .service-box h3 {
+      margin-bottom: 10px;
+    }
+
+    .why {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .why div {
+      font-weight: 500;
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .project {
+      border: 1px solid #eee;
+      height: 180px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gray);
+    }
+
+    .cta {
+      background: #fafafa;
+      text-align: center;
+      border-radius: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: var(--gray);
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 30px;
+      }
+      .hero {
+        padding: 60px 30px;
+      }
+      section {
+        padding: 60px 30px;
+      }
+      .hero h1 {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">ZENX</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Clean & powerful <span>websites</span>.</h1>
+    <p>
+      ZENX builds modern, fast, and high-converting websites for brands and creators who value clarity and results.
+    </p>
+    <a href="#contact" class="btn">Get Your Website</a>
+  </div>
+
+  <!-- About -->
+  <section>
+    <h2 class="section-title">About ZENX</h2>
+    <p class="section-text">
+      ZENX is a focused web brand delivering clean design, strong structure, and real results.  
+      No noise. Just execution.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2 class="section-title">Services</h2>
+    <div class="services">
+      <div class="service-box">
+        <h3>Landing Pages</h3>
+        <p>High-impact pages built to convert visitors into clients.</p>
+      </div>
+      <div class="service-box">
+        <h3>Shopify Stores</h3>
+        <p>Clean and fast Shopify setups focused on sales.</p>
+      </div>
+      <div class="service-box">
+        <h3>UI Improvements</h3>
+        <p>Upgrade your website’s look and user experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section>
+    <h2 class="section-title">Why ZENX?</h2>
+    <div class="why">
+      <div>✔ Clean & modern design</div>
+      <div>✔ Fast delivery</div>
+      <div>✔ Focus on results</div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2 class="section-title">Work</h2>
+    <div class="portfolio">
+      <div class="project">Concept Project</div>
+      <div class="project">Shopify Concept</div>
+      <div class="project">Landing Page</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <h2 class="section-title">Let’s build your website</h2>
+    
+     
+    
+    <br/>
+      
+    <a href="https://www.instagram.com/zenx_shopify/"      href="#" class="btn">Instagram DM</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 ZENX. All rights reserved.
+  </footer>
+
+</body>
+</html>
